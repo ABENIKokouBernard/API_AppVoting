@@ -13,7 +13,7 @@ Route::get('/test-simple', function() {
     ]);
 });
 
-// Le reste de vos routes...
+// Le reste des routes...
 Route::get('/user', function (Request $request) {
     return $request->user();
 })->middleware('auth:sanctum');
